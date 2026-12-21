@@ -43,6 +43,8 @@ extension `WP Travel`.Localized.Test.Unit {
         #expect(double.id == `WP Travel`.Pricing.Category.ID(Cardinal(10)))
         #expect(double.per == .person)
         #expect(double.regular == 1200)
+        #expect(double.term == `WP Travel`.Pricing.Category.Term(title: "Adult"))
+        #expect(localized.trip.pricings.last?.categories.first?.term == nil)
         #expect(double.sale)
         #expect(double.reduced == (try Decimal.Format128.text(Swift.Array("1150.50".utf8))))
         #expect(localized.trip.pricings.last?.categories.first?.per == .group)
