@@ -21,6 +21,20 @@ extension `WP Travel`.Localized.Test.Unit {
         """
 
     @Test
+    func `a described trip reads back as itself, its duration and extras included`() throws {
+        let localized = try `WP Travel`.Localized(jsonString: Self.described)
+
+        #expect(try `WP Travel`.Localized(json: localized.json) == localized)
+    }
+
+    @Test
+    func `a duration without nights reads back without nights`() throws {
+        let duration = `WP Travel`.Duration(days: 6, nights: nil)
+
+        #expect(try `WP Travel`.Duration(json: duration.json) == duration)
+    }
+
+    @Test
     func `a trip gives its code, duration, sale, group, texts, questions, tabs and place`() throws {
         let trip = try `WP Travel`.Localized(jsonString: Self.described).trip
 
