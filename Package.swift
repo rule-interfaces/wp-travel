@@ -21,7 +21,7 @@ let package = Package(
         .package(url: "https://github.com/rule-codes/decimal", branch: "main"),
         .package(url: "https://github.com/rule-codes/tagged", branch: "main"),
         .package(url: "https://github.com/rule-codes/iso-4217", branch: "main"),
-        .package(url: "https://github.com/rule-codes/iso-8601", branch: "main"),
+        .package(url: "https://github.com/rule-codes/iso-8601-1", branch: "main"),
     ],
     targets: [
         .target(
@@ -38,7 +38,7 @@ let package = Package(
                 .product(name: "Decimal", package: "decimal"),
                 .product(name: "Tagged", package: "tagged"),
                 .product(name: "ISO 4217", package: "iso-4217"),
-                .product(name: "ISO 8601", package: "iso-8601"),
+                .product(name: "ISO 8601-1", package: "iso-8601-1"),
             ]
         ),
         .testTarget(
@@ -49,7 +49,7 @@ let package = Package(
                 .product(name: "Cardinal", package: "cardinal"),
                 .product(name: "Decimal", package: "decimal"),
                 .product(name: "ISO 4217", package: "iso-4217"),
-                .product(name: "ISO 8601", package: "iso-8601"),
+                .product(name: "ISO 8601-1", package: "iso-8601-1"),
             ]
         ),
     ],

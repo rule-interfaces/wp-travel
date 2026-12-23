@@ -1,7 +1,7 @@
 import Cardinal
 import Decimal
 import ISO_4217
-import ISO_8601
+import ISO_8601_1
 import JSON
 import Testing
 import WP_Travel
@@ -57,8 +57,8 @@ extension `WP Travel`.Localized.Test.Unit {
 
         #expect(dates.map(\.id) == [21, 22].map { `WP Travel`.Date.ID(Cardinal(Swift.UInt($0))) })
         #expect(dates.map(\.title) == ["Spring", "Weekly"])
-        #expect(dates.first?.start == (try ISO.`8601`.CalendarDate(year: 2030, month: 4, day: 6)))
-        #expect(dates.first?.end == (try ISO.`8601`.CalendarDate(year: 2030, month: 4, day: 13)))
+        #expect(dates.first?.start == (try ISO.`8601`.`1`.CalendarDate(year: 2030, month: 4, day: 6)))
+        #expect(dates.first?.end == (try ISO.`8601`.`1`.CalendarDate(year: 2030, month: 4, day: 13)))
         #expect(dates.map(\.pricings) == [[4, 5], [4]].map { $0.map { `WP Travel`.Pricing.ID(Cardinal(Swift.UInt($0))) } })
         #expect(dates.map(\.recurring) == [false, true])
         #expect(dates.map(\.years) == [.every, `WP Travel`.Date.Years(rawValue: "2030,2031")])
