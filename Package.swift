@@ -22,6 +22,7 @@ let package = Package(
         .package(url: "https://github.com/rule-codes/tagged", branch: "main"),
         .package(url: "https://github.com/rule-codes/iso-4217", branch: "main"),
         .package(url: "https://github.com/rule-codes/iso-8601-1", branch: "main"),
+        .package(url: "https://github.com/rule-codes/product", branch: "main", traits: ["Macro"]),
     ],
     targets: [
         .target(
@@ -39,6 +40,7 @@ let package = Package(
                 .product(name: "Tagged", package: "tagged"),
                 .product(name: "ISO 4217", package: "iso-4217"),
                 .product(name: "ISO 8601-1", package: "iso-8601-1"),
+                .product(name: "Product Macro", package: "product"),
             ]
         ),
         .testTarget(

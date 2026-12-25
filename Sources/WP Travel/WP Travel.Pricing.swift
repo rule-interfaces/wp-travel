@@ -2,32 +2,18 @@ public import Cardinal
 public import Coder
 public import JSON
 public import JSON_Tagged
+import Product_Macro
 public import Tagged
 
 extension `WP Travel` {
+    @Memberwise
     @frozen public struct Pricing: Hashable, Sendable {
         public var id: ID
         public var title: Swift.String
         public var minimum: Cardinal?
         public var maximum: Cardinal?
         public var categories: [`WP Travel`.Pricing.Category]
-        public var extras: [`WP Travel`.Extra.ID]
-
-        public init(
-            id: ID,
-            title: Swift.String,
-            minimum: Cardinal? = nil,
-            maximum: Cardinal? = nil,
-            categories: [`WP Travel`.Pricing.Category],
-            extras: [`WP Travel`.Extra.ID] = []
-        ) {
-            self.id = id
-            self.title = title
-            self.minimum = minimum
-            self.maximum = maximum
-            self.categories = categories
-            self.extras = extras
-        }
+        public var extras: [`WP Travel`.Extra.ID] = []
     }
 }
 
