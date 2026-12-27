@@ -1,1 +1,1 @@
-@frozen public enum `WP Travel` {}
+public enum `WP Travel` {}
