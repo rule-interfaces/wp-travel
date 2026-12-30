@@ -1,7 +1,7 @@
 public import JSON
 
 extension `WP Travel`.Date {
-    @frozen public struct Years: RawRepresentable, Hashable, Sendable {
+    @frozen public struct Years: RawRepresentable, Hashable {
         public let rawValue: Swift.String
 
         public init(rawValue: Swift.String) {

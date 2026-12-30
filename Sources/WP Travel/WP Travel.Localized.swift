@@ -6,7 +6,7 @@ internal import JSON_Macros
 
 extension `WP Travel` {
     @Coded
-    @frozen public struct Localized: Hashable, Sendable {
+    @frozen public struct Localized: Hashable {
         public var currency: ISO.`4217`.Code
         @Named("trip_data") public var trip: `WP Travel`.Trip
 

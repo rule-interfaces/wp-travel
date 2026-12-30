@@ -4,7 +4,7 @@ internal import JSON_Macros
 
 extension `WP Travel` {
     @Coded
-    @frozen public struct Question: Hashable, Sendable {
+    @frozen public struct Question: Hashable {
         public var question: Swift.String
         public var answer: Swift.String
 

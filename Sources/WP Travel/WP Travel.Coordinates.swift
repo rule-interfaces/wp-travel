@@ -5,7 +5,7 @@ internal import JSON_Macros
 
 extension `WP Travel` {
     @Coded
-    @frozen public struct Coordinates: Hashable, Sendable {
+    @frozen public struct Coordinates: Hashable {
         @Named("lat") public var latitude: Swift.String?
         @Named("lng") public var longitude: Swift.String?
         @Named("loc") public var location: Swift.String?

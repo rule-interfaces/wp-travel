@@ -3,7 +3,7 @@ public import Coder
 public import JSON
 
 extension `WP Travel` {
-    @frozen public struct Duration: Hashable, Sendable {
+    @frozen public struct Duration: Hashable {
         public var days: Cardinal?
         public var nights: Cardinal?
 

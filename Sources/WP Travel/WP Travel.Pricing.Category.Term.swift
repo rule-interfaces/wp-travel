@@ -4,7 +4,7 @@ internal import JSON_Macros
 
 extension `WP Travel`.Pricing.Category {
     @Coded
-    @frozen public struct Term: Hashable, Sendable {
+    @frozen public struct Term: Hashable {
         public var title: Swift.String
 
         public init(title: Swift.String) {

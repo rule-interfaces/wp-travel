@@ -6,7 +6,7 @@ public import JSON_Tagged
 public import Tagged
 
 extension `WP Travel`.Pricing {
-    @frozen public struct Category: Hashable, Sendable {
+    @frozen public struct Category: Hashable {
         public var id: ID?
         public var per: Per?
         public var regular: Decimal.Format128?

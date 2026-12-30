@@ -1,7 +1,7 @@
 public import JSON
 
 extension `WP Travel` {
-    @frozen public struct Choice: RawRepresentable, Hashable, Sendable {
+    @frozen public struct Choice: RawRepresentable, Hashable {
         public let rawValue: Swift.String
 
         public init(rawValue: Swift.String) {

@@ -5,7 +5,7 @@ internal import JSON_Macros
 
 extension `WP Travel` {
     @Coded(nulls: .omitted)
-    @frozen public struct Trip: Hashable, Sendable {
+    @frozen public struct Trip: Hashable {
         public var pricings: [`WP Travel`.Pricing]
         public var dates: [`WP Travel`.Date]?
         @Named("trip_code") public var code: Swift.String?

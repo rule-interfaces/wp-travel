@@ -4,7 +4,7 @@ internal import JSON_Macros
 
 extension `WP Travel`.Tab {
     @Coded
-    @frozen public struct Custom: Hashable, Sendable {
+    @frozen public struct Custom: Hashable {
         @Named("tab_key") public var key: Swift.String
         public var label: Swift.String
         public var content: Swift.String

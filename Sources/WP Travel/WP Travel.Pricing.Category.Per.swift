@@ -1,7 +1,7 @@
 public import JSON
 
 extension `WP Travel`.Pricing.Category {
-    @frozen public struct Per: RawRepresentable, Hashable, Sendable {
+    @frozen public struct Per: RawRepresentable, Hashable {
         public let rawValue: Swift.String
 
         public init(rawValue: Swift.String) {

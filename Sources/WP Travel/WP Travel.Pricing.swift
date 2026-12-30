@@ -7,7 +7,7 @@ public import Tagged
 
 extension `WP Travel` {
     @Memberwise
-    @frozen public struct Pricing: Hashable, Sendable {
+    @frozen public struct Pricing: Hashable {
         public var id: ID
         public var title: Swift.String
         public var minimum: Cardinal?

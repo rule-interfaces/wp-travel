@@ -7,7 +7,7 @@ public import JSON_Tagged
 public import Tagged
 
 extension `WP Travel` {
-    @frozen public struct Date: Hashable, Sendable {
+    @frozen public struct Date: Hashable {
         public var id: ID?
         public var title: Swift.String?
         public var start: ISO.`8601`.`1`.CalendarDate
